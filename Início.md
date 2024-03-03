@@ -8,5 +8,6 @@ Fonte: [G1](https://g1.globo.com/economia/noticia/2019/08/30/trabalho-informal-a
 ![7](https://github.com/joaovictor1508/pman/assets/127452811/7851d59e-88f5-478a-b05e-e3e28577812a)
 ![8](https://github.com/joaovictor1508/pman/assets/127452811/fd9aceef-32b7-428d-a6b3-a8c2aecd1502)
 ![9](https://github.com/joaovictor1508/pman/assets/127452811/36a735c8-03d0-465a-96d4-367a798865d8)
-![10](https://github.com/joaovictor1508/pman/assets/127452811/61d48368-4775-475a-99ae-8d1038257b9e)
+![10](https://github.com/joaovictor1508/pman/assets/127452811/c2e9bbb1-007b-4500-8bae-1f36d691f1d1)
+
 Link: [Modelo Canvas](https://github.com/joaovictor1508/pman/wiki/Modelo-Canvas)
