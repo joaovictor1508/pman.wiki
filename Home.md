@@ -1,1 +1,13 @@
-Welcome to the pman wiki!
+![1](https://github.com/joaovictor1508/pman/assets/127452811/e575f271-342a-47cd-8699-8aa2e340ede2)
+![2](https://github.com/joaovictor1508/pman/assets/127452811/eafccebf-0372-4d7a-8b01-c30423d76190)
+![3](https://github.com/joaovictor1508/pman/assets/127452811/d98a0f2d-d655-481b-8966-57a584968711)
+![4](https://github.com/joaovictor1508/pman/assets/127452811/d04d8ed7-7804-4733-a314-a1a00fdb7792)
+Fonte: [G1](https://g1.globo.com/economia/noticia/2019/08/30/trabalho-informal-avanca-para-413percent-da-populacao-ocupada-e-atinge-nivel-recorde-diz-ibge.ghtml)
+![5](https://github.com/joaovictor1508/pman/assets/127452811/89f5a399-f33b-4128-ba53-c95f0acb6d77)
+![6](https://github.com/joaovictor1508/pman/assets/127452811/a8d190ea-0c5b-44bf-95f8-e39157b08f6e)
+![7](https://github.com/joaovictor1508/pman/assets/127452811/7851d59e-88f5-478a-b05e-e3e28577812a)
+![8](https://github.com/joaovictor1508/pman/assets/127452811/fd9aceef-32b7-428d-a6b3-a8c2aecd1502)
+![9](https://github.com/joaovictor1508/pman/assets/127452811/36a735c8-03d0-465a-96d4-367a798865d8)
+![10](https://github.com/joaovictor1508/pman/assets/127452811/c2e9bbb1-007b-4500-8bae-1f36d691f1d1)
+
+Link: [Modelo Canvas](https://github.com/joaovictor1508/pman/wiki/Modelo-Canvas)
