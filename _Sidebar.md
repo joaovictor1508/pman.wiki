@@ -1,5 +1,5 @@
 # 👥 **PMAN**
-# Negócio
+# Projeto
 * ### [Sobre](https://github.com/joaovictor1508/pman/wiki)
 * ### [Canvas do Projeto](https://github.com/joaovictor1508/pman/wiki/Modelo-Canvas)
 # Modelagem
