@@ -1,7 +1,8 @@
 # 👥 **PMAN**
-# Projeto
+# Gestão
 * ### [Sobre](https://github.com/joaovictor1508/pman/wiki)
 * ### [Canvas do Projeto](https://github.com/joaovictor1508/pman/wiki/Modelo-Canvas)
+* ### [Atividades GCS](https://github.com/joaovictor1508/pman/wiki/Atividades-da-GCS)
 # Modelagem
 * ### [AS IS - TO BE](https://github.com/joaovictor1508/pman/wiki/AS-IS--%E2%80%90-TO-BE)
 * ### [Casos de Uso](https://github.com/joaovictor1508/pman/wiki/Casos-de-uso)
