@@ -5,4 +5,6 @@
 # Modelagem
 * ### [AS IS - TO BE](https://github.com/joaovictor1508/pman/wiki/AS-IS--%E2%80%90-TO-BE)
 * ### [Casos de Uso](https://github.com/joaovictor1508/pman/wiki/Casos-de-uso)
+# Negócio
+* ### [Requisitos não funcionais](https://github.com/joaovictor1508/pman/wiki/Requisitos-n%C3%A3o-funcionais)
 
