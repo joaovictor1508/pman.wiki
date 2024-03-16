@@ -43,7 +43,7 @@ Responsável pela Revisão do IC: Gestor PMAN.
 ***
 
 # Processo de controle de versão.
-![Processo de controle de versão.](https://github.com/joaovictor1508/pman/assets/127452811/0dee7da6-fa12-49af-bac3-792a2b8719ea)
+![Processo de controle de versão.](https://github.com/joaovictor1508/pman/assets/127452811/6c595b18-6e66-4372-8d96-63a6aceecde1)
 
 
 
