@@ -25,6 +25,8 @@
   </tr>
 </table>
 
+***
+
 <table>
   <tr>
     <th>Nome:</th>
@@ -32,14 +34,14 @@
   </tr>
   <tr>
     <th>Dados de entrada:</th>
-    <td></td>
+    <td>Dados pessoais do candidato.</td>
   </tr>
   <tr>
     <th>Detalhamento:</th>
-    <td>O contratante solicita a identificação da plataforma (PMAN ID) do candidato.</td>
+    <td>O candidato preenche o formulário de cadastro PMAN.</td>
   </tr>
   <tr>
     <th>Dados de saída:</th>
-    <td>QR Code da conta PMAN do candidato.</td>
+    <td>Cadastrado.</td>
   </tr>
 </table>
