@@ -9,27 +9,6 @@
 <table>
   <tr>
     <th>Nome:</th>
-    <td>Solicitar PMAN ID</td>
-  </tr>
-  <tr>
-    <th>Dados de entrada:</th>
-    <td></td>
-  </tr>
-  <tr>
-    <th>Detalhamento:</th>
-    <td>O contratante solicita a identificação da plataforma (PMAN ID) do candidato.</td>
-  </tr>
-  <tr>
-    <th>Dados de saída:</th>
-    <td>QR Code da conta PMAN do candidato.</td>
-  </tr>
-</table>
-
-***
-
-<table>
-  <tr>
-    <th>Nome:</th>
     <td>Se cadastra na plataforma</td>
   </tr>
   <tr>
@@ -42,6 +21,279 @@
   </tr>
   <tr>
     <th>Dados de saída:</th>
-    <td>Cadastrado.</td>
+    <td></td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Fornecer PMAN ID./td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>O candidato fornece o PMAN ID.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td>QR Code da conta PMAN do candidato.</td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Consulta informações do trabalho./td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>O candidato consulta as informações de trabalho.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td>Informações do trabalho.</td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Marca ponto./td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td>Data, hora e conta PMAN do candidato.</td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>O candidado realiza a marcação de ponto (término do trabalho)</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Recebe pagamento/td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>O candidado recebe o valor do pagamento pelo trabalho realizado.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Finaliza trabalho/td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>O candidato finaliza a sua jornada de trabalho.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Recebe pagamento/td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td>Valor do pagamento.</td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>O candidado recebe o valor do pagamento pelo trabalho realizado.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Solicitar PMAN ID</td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>O contratante solicita a identificação da plataforma (PMAN ID) do candidato.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Escaneia PMAN ID (QR Code)</td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td>QR Code da conta PMAN do candidato.</td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>O candidato escaneia o QR code do cadidato.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Atribui informações de trabalho ao candidato (Cargo, jornada, salário)</td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td>A conta PMAN do candidato.</td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>O contratante atribui um trabalho para o candidato.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Realiza pagamento.</td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td>Conta bancária do candidato PMAN.</td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>O contratante realiza o pagamento do trabalho ao candidato.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Cadastra novo usuário.</td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td>Dados do candidato.</td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>A aplicação realiza o cadastro na plataforma.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Vincula candidato ao contratante.</td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td>Conta PMAN do candidato e conta PMAN do contratante.</td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>A aplicação vincula o candidato ao PMAN.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Associa informações do cargo ao candidato.</td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td>Cargo do candidato.</td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>A aplicação associa informações do cargo ao candidato.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td></td>
   </tr>
 </table>
