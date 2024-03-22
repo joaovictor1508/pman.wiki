@@ -30,7 +30,7 @@
 <table>
   <tr>
     <th>Nome:</th>
-    <td>Fornecer PMAN ID./td>
+    <td>Fornecer PMAN ID.</td>
   </tr>
   <tr>
     <th>Dados de entrada:</th>
@@ -51,7 +51,7 @@
 <table>
   <tr>
     <th>Nome:</th>
-    <td>Consulta informações do trabalho./td>
+    <td>Consulta informações do trabalho.</td>
   </tr>
   <tr>
     <th>Dados de entrada:</th>
@@ -72,7 +72,7 @@
 <table>
   <tr>
     <th>Nome:</th>
-    <td>Marca ponto./td>
+    <td>Marca ponto.</td>
   </tr>
   <tr>
     <th>Dados de entrada:</th>
@@ -93,7 +93,7 @@
 <table>
   <tr>
     <th>Nome:</th>
-    <td>Recebe pagamento/td>
+    <td>Recebe pagamento</td>
   </tr>
   <tr>
     <th>Dados de entrada:</th>
@@ -114,7 +114,7 @@
 <table>
   <tr>
     <th>Nome:</th>
-    <td>Finaliza trabalho/td>
+    <td>Finaliza trabalho</td>
   </tr>
   <tr>
     <th>Dados de entrada:</th>
@@ -135,7 +135,7 @@
 <table>
   <tr>
     <th>Nome:</th>
-    <td>Recebe pagamento/td>
+    <td>Recebe pagamento</td>
   </tr>
   <tr>
     <th>Dados de entrada:</th>
@@ -295,5 +295,90 @@
   <tr>
     <th>Dados de saída:</th>
     <td></td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Notifica vínculo de trabalho.</td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>A aplicação notifica o candidato do novo trabalho vinculado.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td>Mensagem de novo trabalho ao candidato.</td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Compartilha informações relacionados ao trabalho (jornada, atribuições).</td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td>Informações relacionadas ao trabalho.</td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>A aplicação compartilha informações relacionadas a jornada de  trabalho.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Calcula pagamento proporcional.</td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td>Trabalho realizado pelo candidato.</td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>A aplicação calcula o pagamento proporcional ao tempo de trabalho realizado pelo candidato.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td>Valor calculado do pagamento do candidato.</td>
+  </tr>
+</table>
+
+
+***
+
+<table>
+  <tr>
+    <th>Nome:</th>
+    <td>Compartilha resumo de pagamento com link.</td>
+  </tr>
+  <tr>
+    <th>Dados de entrada:</th>
+    <td>Valor calculado do pagamento do candidato.</td>
+  </tr>
+  <tr>
+    <th>Detalhamento:</th>
+    <td>A aplicação compartilha um resumo de pagamento juntamente com o link que redireciona para o PIX.</td>
+  </tr>
+  <tr>
+    <th>Dados de saída:</th>
+    <td>Valor calculado do pagamento do candidato.</td>
   </tr>
 </table>
