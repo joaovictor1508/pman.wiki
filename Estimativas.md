@@ -114,7 +114,7 @@ PUC = (PA*DA)/36
 	<tbody>
 	<tr>
 		<td>UC:</td>
-		<td>001 - Atribuir um cargo ao candidato<br></td>
+		<td>UC001 - Atribuir um cargo ao candidato<br></td>
 	</tr>
 	<tr>
 		<td>Tipo de interação:</td>
