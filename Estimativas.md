@@ -139,7 +139,7 @@ Dimensão de negócio:
 	<tbody>
 	<tr>
 		<td>UC:</td>
-		<tdUC002 - Realizar pagamento<br></td>
+		<td>UC002 - Realizar pagamento<br></td>
 	</tr>
 	<tr>
 		<td>Tipo de interação:</td>
