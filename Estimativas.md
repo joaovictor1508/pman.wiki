@@ -102,11 +102,11 @@ PUC = (PA*DA)/36
 
 ### Dimensões
 Dimensão Organizacional:
-Dimensão de infraestrutura de desenvolvimento:
-Dimensão da equipe:
-Dimensão da tecnologia:
-Dimensão de processo:
-Dimensão de negócio:
+<br>Dimensão de infraestrutura de desenvolvimento:
+<br>Dimensão da equipe:
+<br>Dimensão da tecnologia:
+<br>Dimensão de processo:
+<br>Dimensão de negócio:
 
 ### Detalhamento por UC
 
