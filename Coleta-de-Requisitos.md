@@ -35,3 +35,38 @@
 ***
 
 ## Backlog do produto
+
+
+<table>
+	<thead>
+	<tr>
+		<th>ID</th>
+		<th>Descrição de História</th>
+		<th>Funcionalidade</th>
+	</tr>	</thead>	<tbody>	<tr>
+		<td>H1&nbsp;</td>
+		<td>Como contratante, eu preciso atribuir um cargo ao meu candidato e informações do trabalho.</td>
+		<td>Atribuir um cargo ao candidato.</td>
+	</tr>
+	<tr>
+		<td>H2</td>
+		<td>Como contratante, eu preciso realizar o pagamento ao meu candidato.</td>
+		<td>Realizar pagamento.</td>
+	</tr>
+	<tr>
+		<td>H3</td>
+		<td>Como candidato, eu preciso me cadastrar na plataforma.</td>
+		<td>Cadastrar na plataforma.</td>
+	</tr>
+	<tr>
+		<td>H4</td>
+		<td>Como candidato, eu gostaria de consultar detalhes do meu trabalho.</td>
+		<td>Consultar informações de trabalho.</td>
+	</tr>
+	<tr>
+		<td>H5</td>
+		<td>Como candidato, eu preciso registrar os horários trabalhados.</td>
+		<td>Registrar ponto.</td>
+	</tr>
+	<tbody>
+</table>
