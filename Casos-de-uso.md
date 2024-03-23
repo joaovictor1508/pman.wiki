@@ -28,7 +28,8 @@
     <td>
       <ol>
         <li>O contratante solicita o PMAN ID do candidato.</li>
-        <li>O candidato informa o seu PMAN ID.</li>
+        <li>O candidato fornece o seu PMAN ID (QR Code).</li>
+        <li>O contratante escaneia o PMAN ID do candidato (QR Code).</li>
         <li>O contratante atribui um cargo ao candidato inserindo informações do trabalho (jornada, função, salário, etc.).</li>
       </ol>
     </td>
@@ -72,8 +73,8 @@
     <th>Fluxo Principal</th>
     <td>
       <ol>
-        <li>O contratante recebe uma notificação do sistema, informando que chegou o dia do pagamento.</li>
-        <li>O contratante confirma o valor do pagamento e é encaminhado para fazer o PIX.</li>
+        <li>O contratante recebe uma notificação do sistema, informando que chegou a data combinada para o pagamento junto ao resumo do pagamento necessário.</li>
+        <li>O contratante realiza o pagamento.</li>
       </ol>
     </td>
   </tr>
@@ -108,18 +109,9 @@
       <ol>
         <li>O candidato acessa a plataforma.</li>
         <li>O sistema apresenta um formulário de registro.</li>
-        <li>O candidato preenche todos os campos obrigatórios do formulário.</li>
-        <li>O sistema verifica se as informações são válidas.</li>
-        <li>O sistema informa ao candidato que o cadastro foi finalizado com sucesso.</li>
-      </ol>
-    </td>
-  </tr>
-  <tr>
-    <th>Fluxo Alternativo</th>
-    <td>
-      <ol>
-        <li>A partir do passo 4 do fluxo principal.</li>
-        <li>O sistema informa ao candidato que os dados são inválidos impossibilitando o cadastro.</li>
+        <li>O candidato preenche todos os campo do formulário.</li>
+        <li>O sistema cadastra o novo usuário.</li>
+        <li>O sistema leva o candidato para sua tela do PMAN ID.</li>
       </ol>
     </td>
   </tr>
@@ -153,10 +145,8 @@
     <td>
       <ol>
         <li>O candidato acessa a plataforma.</li>
-        <li>O candidato seleciona que deseja consultar seus trabalhos.</li>
-        <li>O sistema exibe todos os trabalhos atribuídos.</li>
-        <li>O candidato seleciona qual trabalho deseja visualizar as informações.</li>
-        <li>O sistema exibe um formulário com as informações do trabalho selecionado.</li>
+        <li>O candidato seleciona que deseja consultar informações de trabalho.</li>
+        <li>O sistema exibe as informações dos trabalhos atribuídos a ele.</li>
       </ol>
     </td>
   </tr>
@@ -165,8 +155,8 @@
     <td>
       <ol>
         <li>O candidato acessa a plataforma.</li>
-        <li>O candidato seleciona que deseja consultar seus trabalhos.</li>
-        <li>O sistema informa ao candidato que o mesmo não está atribuído a nenhum trabalho.</li>
+        <li>O candidato seleciona que deseja consultar informações de trabalho.</li>
+        <li>O sistema informa ao candidato que o mesmo não está associado a nenhum trabalho.</li>
       </ol>
     </td>
   </tr>
@@ -200,6 +190,8 @@
     <td>
       <ol>
         <li>O candidato acessa a plataforma.</li>
+        <li>O candidato seleciona que deseja consultar informações de trabalho.</li>
+        <li>O sistema exibe as informações dos trabalhos atribuídos a ele.</li>
         <li>O candidato seleciona que deseja registrar seu ponto.</li>
         <li>O sistema exibe a tela de registro de ponto.</li>
         <li>O candidato confirma a hora.</li>
