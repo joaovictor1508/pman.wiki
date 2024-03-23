@@ -4,7 +4,7 @@
 ***
 
 # TO BE - Contratação informal com PMAN
-![TOBE](https://github.com/joaovictor1508/pman/assets/100852008/734ae0f1-0429-4ae6-bcbc-377039c0e765)
+![TOBE](https://github.com/joaovictor1508/pman/assets/100852008/e7c2692d-0077-4960-a433-062d3732630f)
 
 ## Especificação das Tarefas
 
