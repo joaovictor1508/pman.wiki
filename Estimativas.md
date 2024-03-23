@@ -139,7 +139,7 @@ Dimensão de negócio:
 	<tbody>
 	<tr>
 		<td>UC:</td>
-		<td>002 - Atribuir um cargo ao candidato<br></td>
+		<tdUC002 - Realizar pagamento<br></td>
 	</tr>
 	<tr>
 		<td>Tipo de interação:</td>
@@ -164,7 +164,7 @@ Dimensão de negócio:
 	<tbody>
 	<tr>
 		<td>UC:</td>
-		<td>003 - Atribuir um cargo ao candidato<br></td>
+		<td>UC003 - Cadastrar na plataforma<br></td>
 	</tr>
 	<tr>
 		<td>Tipo de interação:</td>
@@ -189,7 +189,7 @@ Dimensão de negócio:
 	<tbody>
 	<tr>
 		<td>UC:</td>
-		<td>004 - Atribuir um cargo ao candidato<br></td>
+		<td>UC004 - Consultar informações do trabalho<br></td>
 	</tr>
 	<tr>
 		<td>Tipo de interação:</td>
@@ -214,7 +214,7 @@ Dimensão de negócio:
 	<tbody>
 	<tr>
 		<td>UC:</td>
-		<td>005 - Atribuir um cargo ao candidato<br></td>
+		<td>UC005 - Registrar ponto<br></td>
 	</tr>
 	<tr>
 		<td>Tipo de interação:</td>
