@@ -101,12 +101,12 @@ PA = PNA*C <br>
 PUC = (PA*DA)/36
 
 ### Dimensões
-Dimensão Organizacional:
-<br>Dimensão de infraestrutura de desenvolvimento:
-<br>Dimensão da equipe:
-<br>Dimensão da tecnologia:
-<br>Dimensão de processo:
-<br>Dimensão de negócio:
+* Dimensão Organizacional: <br>
+* Dimensão de infraestrutura de desenvolvimento: <br>
+* Dimensão da equipe: <br>
+* Dimensão da tecnologia: <br>
+* Dimensão de processo: <br>
+* Dimensão de negócio: <br>
 
 ### Detalhamento por UC
 
