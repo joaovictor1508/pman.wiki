@@ -70,3 +70,41 @@
 	</tr>
 	<tbody>
 </table>
+
+
+### Prioridades
+
+
+<table>
+	<thead>
+	<tr>
+		<th>ID</th>
+		<th>Funcionalidade</th>
+		<th>Prioridade</th>
+	</tr>	</thead>	<tbody>	<tr>
+		<td>1&nbsp;</td>
+		<td>Atribuir um cargo ao candidato.</td>
+		<td>Muito Alta</td>
+	</tr>
+	<tr>
+		<td>2</td>
+		<td>Realizar pagamento.<br></td>
+		<td>Média</td>
+	</tr>
+	<tr>
+		<td>3</td>
+		<td>Cadastrar na plataforma.<br></td>
+		<td>Muito Alta</td>
+	</tr>
+	<tr>
+		<td>4</td>
+		<td>Consultar informações de trabalho.<br></td>
+		<td>Média</td>
+	</tr>
+	<tr>
+		<td>5</td>
+		<td>Registrar ponto.<br></td>
+		<td>Alta</td>
+	</tr>
+	<tbody>
+</table>
