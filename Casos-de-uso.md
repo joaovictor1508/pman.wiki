@@ -31,6 +31,7 @@
         <li>O candidato fornece o seu PMAN ID (QR Code).</li>
         <li>O contratante escaneia o PMAN ID do candidato (QR Code).</li>
         <li>O contratante atribui um cargo ao candidato inserindo informações do trabalho (jornada, função, salário, etc.).</li>
+        <li>O sistema associa informações do candidato ao cargo e vincula candidato ao contratante.</li>
       </ol>
     </td>
   </tr>
@@ -39,8 +40,9 @@
     <td>
       <ol>
         <li>O contratante solicita o PMAN ID do candidato.</li>
-        <li>O candidato informa o seu PMAN ID.</li>
-        <li>O contratante atribui um cargo ao candidato inserindo informações do trabalho (jornada, função, salário, etc.).</li>
+        <li>O candidato se cadastra na plataforma.</li>
+        <li>O sistema cadastra o usuario na plataforma.</li>
+        <li>Segue fluxo principal a partir do passo 2</li>
       </ol>
     </td>
   </tr>
