@@ -19,72 +19,72 @@
 	<tbody>
 	<tr>
 		<td>UC001 - Atribuir um cargo ao candidato</td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
+		<td>3</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
 	</tr>
 	<tr>
 		<td>UC002 - Realizar pagamento</td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
+        <td>3</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
 	</tr>
 	<tr>
 		<td>UC003 - Cadastrar na plataforma</td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
+        <td>3</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
 	</tr>
 	<tr>
 		<td>UC004 - Consultar informações do trabalho</td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
+        <td>3</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
 	</tr>
 	<tr>
 		<td>UC005 - Registrar ponto<br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
+        <td>3</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
 	</tr>
 	<tr>
 		<td>TOTAL</td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
-		<td><br></td>
+        <td>15</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
+		<td>0</td>
 		<td>PA</td>
 		<td>DA</td>
 		<td>PUC</td>
@@ -118,7 +118,7 @@ PUC = (PA*DA)/36
 	</tr>
 	<tr>
 		<td>Tipo de interação:</td>
-		<td><br></td>
+		<td>Complexa (Interface gráfica)</td>
 	</tr>
 	<tr>
 		<td>Regras de negócio:</td>
@@ -143,7 +143,7 @@ PUC = (PA*DA)/36
 	</tr>
 	<tr>
 		<td>Tipo de interação:</td>
-		<td><br></td>
+		<td>Complexa (Interface gráfica)</td>
 	</tr>
 	<tr>
 		<td>Regras de negócio:</td>
@@ -168,7 +168,7 @@ PUC = (PA*DA)/36
 	</tr>
 	<tr>
 		<td>Tipo de interação:</td>
-		<td><br></td>
+		<td>Complexa (Interface gráfica)</td>
 	</tr>
 	<tr>
 		<td>Regras de negócio:</td>
@@ -193,7 +193,7 @@ PUC = (PA*DA)/36
 	</tr>
 	<tr>
 		<td>Tipo de interação:</td>
-		<td><br></td>
+		<td>Complexa (Interface gráfica)</td>
 	</tr>
 	<tr>
 		<td>Regras de negócio:</td>
@@ -218,7 +218,7 @@ PUC = (PA*DA)/36
 	</tr>
 	<tr>
 		<td>Tipo de interação:</td>
-		<td><br></td>
+		<td>Complexa (Interface gráfica)</td>
 	</tr>
 	<tr>
 		<td>Regras de negócio:</td>
