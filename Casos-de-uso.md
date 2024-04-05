@@ -75,6 +75,7 @@
     <th>Fluxo Principal</th>
     <td>
       <ol>
+<li>O sistema calcula o pagamento proporcional do candidato e envia uma notificação ao contratante.</li>
         <li>O contratante recebe uma notificação do sistema, informando que chegou a data combinada para o pagamento junto ao resumo do pagamento necessário.</li>
         <li>O contratante realiza o pagamento.</li>
       </ol>
