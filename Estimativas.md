@@ -23,11 +23,11 @@
 		<td>1</td>
 		<td>2</td>
 		<td>3</td>
-		<td>0</td>
-		<td>0</td>
-		<td>0</td>
-		<td>0</td>
-		<td>0</td>
+		<td>9</td>
+		<td>1</td>
+		<td>9</td>
+		<td>23</td>
+		<td>5,75</td>
 	</tr>
 	<tr>
 		<td>UC002 - Realizar pagamento</td>
@@ -35,11 +35,11 @@
 		<td>1</td>
 		<td>2</td>
 		<td>2</td>
-		<td>0</td>
-		<td>0</td>
-		<td>0</td>
-		<td>0</td>
-		<td>0</td>
+		<td>8</td>
+		<td>1</td>
+		<td>8</td>
+		<td>23</td>
+		<td>5,11</td>
 	</tr>
 	<tr>
 		<td>UC003 - Cadastrar na plataforma</td>
@@ -47,11 +47,11 @@
 		<td>1</td>
 		<td>1</td>
 		<td>2</td>
-		<td>0</td>
-		<td>0</td>
-		<td>0</td>
-		<td>0</td>
-		<td>0</td>
+		<td>7</td>
+		<td>1</td>
+		<td>7</td>
+		<td>23</td>
+		<td>4,47</td>
 	</tr>
 	<tr>
 		<td>UC004 - Consultar informações do trabalho</td>
@@ -59,11 +59,11 @@
 		<td>1</td>
 		<td>1</td>
 		<td>1</td>
-		<td>0</td>
-		<td>0</td>
-		<td>0</td>
-		<td>0</td>
-		<td>0</td>
+		<td>6</td>
+		<td>1</td>
+		<td>6</td>
+		<td>23</td>
+		<td>3,83</td>
 	</tr>
 	<tr>
 		<td>UC005 - Registrar ponto<br></td>
@@ -71,11 +71,11 @@
 		<td>1</td>
 		<td>1</td>
 		<td>2</td>
-		<td>0</td>
-		<td>0</td>
-		<td>0</td>
-		<td>0</td>
-		<td>0</td>
+		<td>7</td>
+		<td>1</td>
+		<td>7</td>
+		<td>23</td>
+		<td>4,47</td>
 	</tr>
 	<tr>
 		<td>TOTAL</td>
@@ -83,22 +83,35 @@
 		<td>5</td>
 		<td>7</td>
 		<td>10</td>
-		<td>0</td>
-		<td>0</td>
-		<td>PA</td>
-		<td>DA</td>
-		<td>PUC</td>
+		<td>37</td>
+		<td>5</td>
+		<td>37</td>
+		<td>115</td>
+		<td>23,13</td>
 	</tr>
 	<tbody>
 </table>
 
-Calcule o valos dos PUCs usando o valor do DA=23
+PA = PNA * C <br>
+PUC = (PA * DA)/36
+
 
 ### Valores
 Calcule o esforço, prazo e custo do projeto levando em consideração: tamanho da equipe, valor hora de trabalho = $70,00, jornada de trabalho de 8 horas e uma estimativa de 20horas por PUC.
 
-PA = PNA*C <br>
-PUC = (PA*DA)/36
+PUC = 23,13
+Produtividade = 20h/PUC
+Equipe = 3
+Jornada = 8h/dia
+Valor/h = R$30,00
+
+**Total de horas = 20 * 23,13 = 462,6h**
+
+Total de dias = 462,6/8 = 57,82 <br>
+Dias/Equipe = 57,82/3 = 19,3
+
+**Custo = 462,6 * 30 = R$13.878**
+
 
 
 ### Detalhamento por UC
