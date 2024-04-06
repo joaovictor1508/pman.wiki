@@ -30,7 +30,7 @@
         <li>O contratante solicita o PMAN ID do candidato.</li>
         <li>O candidato fornece o seu PMAN ID (QR Code).</li>
         <li>O contratante escaneia o PMAN ID do candidato (QR Code).</li>
-        <li>O contratante atribui um cargo ao candidato inserindo informações do trabalho (jornada, função, salário, etc.).</li>
+        <li>O contratante atribui informações do cargo ao candidato inserindo informações do trabalho (jornada, função, salário, etc.).</li>
         <li>O sistema associa informações do candidato ao cargo e vincula candidato ao contratante.</li>
       </ol>
     </td>
