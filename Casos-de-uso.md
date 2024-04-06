@@ -137,7 +137,7 @@
   </tr>
   <tr>
     <th>Pré-Condição</th>
-    <td>O candidato precisa estar atribuído à algum cargo.</td>
+    <td>O candidato precisa ter informações do cargo em eu perfil.</td>
   </tr>
   <tr>
     <th>Pós-Condição</th>
@@ -182,7 +182,7 @@
   </tr>
   <tr>
     <th>Pré-Condição</th>
-    <td>O candidato precisa estar atribuído a algum cargo.</td>
+    <td>O candidato precisa ter informações do cargo em eu perfil.</td>
   </tr>
   <tr>
     <th>Pós-Condição</th>
