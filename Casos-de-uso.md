@@ -65,7 +65,7 @@
   </tr>
   <tr>
     <th>Pré-Condição</th>
-    <td>Contratante ter acesso ao PIX.</td>
+    <td>Uma data de pagamento deve ter sido estipulada pelo contratante.</td>
   </tr>
   <tr>
     <th>Pós-Condição</th>
