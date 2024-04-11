@@ -49,11 +49,35 @@ Tarefas identificadas na estruturação do sistema.
 			<td>UC</td>
 		</tr>
                 <tr>
+			<td>Envia notificação ao contratante informando que chegou a data do pagamento junto ao resumo do pagamento necessário.</td>
+			<td>UC</td>
+		</tr>
+                <tr>
+			<td>Apresentar formulário de cadastro de usuário.</td>
+			<td>UC</td>
+		</tr>
+                <tr>
+			<td>Cadastrar novo usuário.</td>
+			<td>UC</td>
+		</tr>
+                <tr>
+			<td>Apresentar formulário de Perfil do candidato (Tela do PMAN ID).</td>
+			<td>UC</td>
+		</tr>
+                <tr>
 			<td>Exibe as informações dos trabalhos atribuídos a ele.</td>
 			<td>UC</td>
 		</tr>
                 <tr>
-			<td>Registrar o ponto do candidato.</td>
+			<td>Registra o ponto do candidato.</td>
+			<td>UC</td>
+		</tr>
+                <tr>
+			<td>Informa ao candidato que o mesmo não está associado a nenhum trabalho.</td>
+			<td>UC</td>
+		</tr>
+                <tr>
+			<td>Exibir a tela de registro de ponto.</td>
 			<td>UC</td>
 		</tr>
 	</tbody>
@@ -73,11 +97,23 @@ Tarefas individuais
 			<td>TO BE</td>
 		</tr>
 		<tr>
-		        <td>Notificar vínculo de trabalho.</td>
+		        <td>Notificar contratante que chegou a data combinada para o pagamento.</td>
 			<td>TO BE</td>
 		</tr>
 		<tr>
+		        <td>Exibir formulário de perfil do candidato (PMAN ID).</td>
+			<td>TO BE</td>
+		</tr>
+		<tr>
+		        <td>Exibir formulário de registro de ponto.</td>
+			<td>UC</td>
+		</tr>
+		<tr>
 		        <td>Registrar o ponto do candidato.</td>
+			<td>UC</td>
+		</tr>
+		<tr>
+		        <td>Informar ao candidato que o mesmo não está associado a nenhum trabalho.</td>
 			<td>UC</td>
 		</tr>
          </tbody>
