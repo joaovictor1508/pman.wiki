@@ -111,7 +111,7 @@
     <td>
       <ol>
         <li>O candidato acessa a plataforma.</li>
-        <li>O sistema apresenta um formulário de registro.</li>
+        <li>O sistema apresenta um formulário de cadastro de usuário.</li>
         <li>O candidato preenche todos os campo do formulário.</li>
         <li>O sistema cadastra o novo usuário.</li>
         <li>O sistema leva o candidato para sua tela do PMAN ID.</li>
