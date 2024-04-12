@@ -112,5 +112,23 @@ Tarefas individuais
 		<tr>
 		        <td>Notificar contratante do pagamento pendente.</td>
 		</tr>
+		<tr>
+		        <td>Gerar link de pagamento.</td>
+		</tr>
+		<tr>
+		        <td>Exibir formulário de registro.</td>
+		</tr>
+		<tr>
+		        <td>Exibir perfil do candidato (PMAN ID).</td>
+		</tr>
+		<tr>
+		        <td>Registrar ponto.</td>
+		</tr>
+		<tr>
+		        <td>Notificar candidato que o mesmo não está associado a nenhum trabalho.</td>
+		</tr>
+		<tr>
+		        <td>Exibir tela de registro de ponto.</td>
+		</tr>
          </tbody>
 </table>
