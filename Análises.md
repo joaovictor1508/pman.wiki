@@ -1,5 +1,5 @@
 # Tarefas Identificadas (TO BE e UC)
-Tarefas identificadas na estruturação do sistema.
+## Tarefas identificadas na estruturação do sistema.
 <table class="tabela">
 	<thead>
 		<tr>
@@ -84,7 +84,7 @@ Tarefas identificadas na estruturação do sistema.
 </table>
 <br>
 
-Operações candidatas
+## Operações candidatas
 <table class="tabela">
 	<thead>
 		<tr>
@@ -222,4 +222,37 @@ Operações candidatas
 		</tr>
         </tbody>
 </table>
+<br>
+
+
+## Análise de Gaps <br>
+**<< Serviço de Usuário >>**
+Gap de lógica.<br>
+Gap de dados.<br>
+**<< Serviço de Pagamento >><br>**
+Gap de lógica.<br>
+Gap de formato.<br>
+Gap de protocolo.<br>
+**<< Serviço de ponto>><br>**
+Gap de lógica.<br>
+Gap de dados.<br>
+**<< Serviço de notificação>><br>**
+Gap de lógica.<br>
+**<< Serviço de exibição>><br>**
+Gap de lógica.<br>
+<br>
+## Cenários de Reuso <br>
+Cadastrar usuário na plataforma. -  Operação não existente.<br>
+Vincular candidato ao contratante. -  Operação não existente.<br>
+Associar informações de trabalho ao candidato. -  Operação não existente.<br>
+Calcular pagamento proporcional do candidato. -  Operação não existente.<br>
+Gerar link de pagamento. -  Operação não existente.<br>
+Registrar ponto. -  Operação não existente.<br>
+Notificar vínculo de trabalho ao candidato. -  Operação não existente.<br>
+Notificar candidato que o mesmo não está associado a nenhum trabalho. -  Operação não existente.<br>
+Notificar contratante do pagamento pendente. -  Operação não existente.<br>
+Exibir informações dos trabalhos do candidato. -  Operação não existente.<br>
+Exibir tela de registro de ponto. -  Operação não existente.<br>
+Exibir formulário de registro. -  Operação não existente.<br>
+Exibir perfil do candidato (PMAN ID) -  Operação não existente.<br>
 
