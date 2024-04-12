@@ -152,7 +152,7 @@ Operações candidatas
 		</tr>
         </tbody>
 </table>
-
+<br>
 <table class="tabela">
 	<thead>
 		<tr>
@@ -168,7 +168,7 @@ Operações candidatas
 		</tr>
         </tbody>
 </table>
-
+<br>
 <table class="tabela">
 	<thead>
 		<tr>
@@ -181,7 +181,7 @@ Operações candidatas
 		</tr>
         </tbody>
 </table>
-
+<br>
 <table class="tabela">
 	<thead>
 		<tr>
@@ -200,7 +200,7 @@ Operações candidatas
 		</tr>
         </tbody>
 </table>
-
+<br>
 <table class="tabela">
 	<thead>
 		<tr>
