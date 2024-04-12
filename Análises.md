@@ -83,7 +83,8 @@ Tarefas identificadas na estruturação do sistema.
 	</tbody>
 </table>
 <br>
-Tarefas individuais
+
+Operações candidatas
 <table class="tabela">
 	<thead>
 		<tr>
@@ -132,3 +133,93 @@ Tarefas individuais
 		</tr>
          </tbody>
 </table>
+<br>
+<table class="tabela">
+	<thead>
+		<tr>
+			<th><< Serviço de Usuário >></th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>+ Cadastrar usuário na plataforma.</td>
+		</tr>
+		<tr>
+			<td>+ Vincular candidato ao contratante.</td>
+		</tr>
+		<tr>
+			<td>+ Associar informações de trabalho ao candidato.</td>
+		</tr>
+        </tbody>
+</table>
+
+<table class="tabela">
+	<thead>
+		<tr>
+			<th><< Serviço de Pagamento >></th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>+ Calcular pagamento proporcional do candidato.</td>
+		</tr>
+		<tr>
+			<td>+ Gerar link de pagamento.</td>
+		</tr>
+        </tbody>
+</table>
+
+<table class="tabela">
+	<thead>
+		<tr>
+			<th><< Serviço de ponto>></th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>+ Registrar ponto.</td>
+		</tr>
+        </tbody>
+</table>
+
+<table class="tabela">
+	<thead>
+		<tr>
+			<th><< Serviço de notificação>></th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>+ Notificar vínculo de trabalho ao candidato.</td>
+		</tr>
+		<tr>
+			<td>+ Notificar candidato que o mesmo não está associado a nenhum trabalho.</td>
+		</tr>
+		<tr>
+			<td>+ Notificar contratante do pagamento pendente.</td>
+		</tr>
+        </tbody>
+</table>
+
+<table class="tabela">
+	<thead>
+		<tr>
+			<th><< Serviço de exibição>></th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>+ Exibir informações dos trabalhos do candidato.</td>
+		</tr>
+		<tr>
+			<td>+ Exibir tela de registro de ponto.</td>
+		</tr>
+		<tr>
+			<td>+ Exibir formulário de registro.</td>
+		</tr>
+		<tr>
+			<td>+ Exibir perfil do candidato (PMAN ID).</td>
+		</tr>
+        </tbody>
+</table>
+
