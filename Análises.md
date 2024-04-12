@@ -88,33 +88,29 @@ Tarefas individuais
 	<thead>
 		<tr>
 			<th>Tarefa</th>
-			<th>Origem</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-		        <td>Compartilhar resumo de pagamento com link.</td>
-			<td>TO BE</td>
+		        <td>Cadastrar usuário na plataforma.</td>
 		</tr>
 		<tr>
-		        <td>Notificar contratante que chegou a data combinada para o pagamento.</td>
-			<td>TO BE</td>
+		        <td>Associar informações de trabalho ao candidato.</td>
 		</tr>
 		<tr>
-		        <td>Exibir formulário de perfil do candidato (PMAN ID).</td>
-			<td>TO BE</td>
+		        <td>Vincular candidato ao contratante.</td>
 		</tr>
 		<tr>
-		        <td>Exibir formulário de registro de ponto.</td>
-			<td>UC</td>
+		        <td>Notificar vínculo de trabalho ao candidato.</td>
 		</tr>
 		<tr>
-		        <td>Registrar o ponto do candidato.</td>
-			<td>UC</td>
+		        <td>Exibir informações dos trabalhos do candidato.</td>
 		</tr>
 		<tr>
-		        <td>Informar ao candidato que o mesmo não está associado a nenhum trabalho.</td>
-			<td>UC</td>
+		        <td>Calcular pagamento proporcional do candidato.</td>
+		</tr>
+		<tr>
+		        <td>Notificar contratante do pagamento pendente.</td>
 		</tr>
          </tbody>
 </table>
