@@ -142,6 +142,9 @@
 	</thead>
 	<tbody>
 		<tr>
+<td>Tipo: Tarefa</td>
+		<tr>
+		<tr>
 			<td>+ Cadastrar usuário na plataforma.</td>
 		</tr>
 		<tr>
@@ -161,6 +164,9 @@
 	</thead>
 	<tbody>
 		<tr>
+<td>Tipo: Tarefa</td>
+		<tr>
+		<tr>
 			<td>+ Calcular pagamento proporcional do candidato.</td>
 		</tr>
 		<tr>
@@ -177,6 +183,9 @@
 	</thead>
 	<tbody>
 		<tr>
+<td>Tipo: Entidade</td>
+		<tr>
+		<tr>
 			<td>+ Registrar ponto.</td>
 		</tr>
         </tbody>
@@ -189,6 +198,9 @@
 		</tr>
 	</thead>
 	<tbody>
+		<tr>
+<td>Tipo: Utilitário</td>
+		<tr>
 		<tr>
 			<td>+ Notificar vínculo de trabalho ao candidato.</td>
 		</tr>
@@ -208,6 +220,9 @@
 		</tr>
 	</thead>
 	<tbody>
+		<tr>
+<td>Tipo: Utilitário</td>
+		<tr>
 		<tr>
 			<td>+ Exibir informações dos trabalhos do candidato.</td>
 		</tr>
