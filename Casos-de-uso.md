@@ -1,15 +1,15 @@
 # Diagrama de casos de uso
-![diagramaCasoUso](https://github.com/joaovictor1508/pman/assets/91041293/a7238d70-d4be-4afd-ad8c-cc8d45da4366)
+![diagrama_UC](https://github.com/joaovictor1508/pman/assets/127452811/b86a77c7-8fe8-460a-9c24-3e8fc183272d)
 
 # Especificações de casos de uso
 <table>
   <tr>
     <th>Identificação</th>
-    <td>UC001 - Atribuir um cargo ao candidato.</td>
+    <td>UC001 - Atribuir informações de trabalho ao candidato.</td>
   </tr>
   <tr>
     <th>Função</th>
-    <td>Caso de uso no qual o contratante atribui um cargo ao perfil PMAN do candidato.</td>
+    <td>Caso de uso no qual o contratante atribui informações de trabalho ao perfil PMAN do candidato.</td>
   </tr>
   <tr>
     <th>Atores</th>
@@ -21,7 +21,7 @@
   </tr>
   <tr>
     <th>Pós-Condição</th>
-    <td>Cargo atribuído ao candidato.</td>
+    <td>Informações de trabalho atribuídas ao candidato.</td>
   </tr>
   <tr>
     <th>Fluxo Principal</th>
@@ -31,7 +31,7 @@
         <li>O candidato fornece o seu PMAN ID (QR Code).</li>
         <li>O contratante escaneia o PMAN ID do candidato (QR Code).</li>
         <li>O contratante atribui informações do cargo ao candidato inserindo informações do trabalho (jornada, função, salário, etc.).</li>
-        <li>O sistema associa informações do candidato ao cargo e vincula candidato ao contratante.</li>
+        <li>O sistema associa informações de trabalho ao perfil PMAN do candidato e vincula o candidato ao contratante.</li>
       </ol>
     </td>
   </tr>
