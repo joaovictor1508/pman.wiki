@@ -69,25 +69,25 @@
 		<td>UC005 - Registrar ponto<br></td>
         <td>3</td>
 		<td>1</td>
-		<td>1</td>
 		<td>2</td>
-		<td>7</td>
+		<td>2</td>
+		<td>8</td>
 		<td>1</td>
-		<td>7</td>
+		<td>8</td>
 		<td>23</td>
-		<td>4,47</td>
+		<td>5,11</td>
 	</tr>
 	<tr>
 		<td>TOTAL</td>
         <td>18</td>
 		<td>5</td>
-		<td>7</td>
+		<td>8</td>
 		<td>10</td>
-		<td>37</td>
+		<td>38</td>
 		<td>5</td>
-		<td>37</td>
+		<td>38</td>
 		<td>115</td>
-		<td>23,13</td>
+		<td>23,77</td>
 	</tr>
 	<tbody>
 </table>
@@ -120,7 +120,7 @@ Dias/Equipe = 57,82/3 = 19,3
 	<tbody>
 	<tr>
 		<td>UC:</td>
-		<td>UC001 - Atribuir um cargo ao candidato<br></td>
+		<td>UC001 - Atribuir informações de trabalho ao candidato<br></td>
 	</tr>
 	<tr>
 		<td>Tipo de interação:</td>
@@ -232,7 +232,7 @@ Dias/Equipe = 57,82/3 = 19,3
 	</tr>
 	<tr>
 		<td>Entidades:</td>
-		<td>1. Candidato</td>
+		<td>1. Candidato<br>2. Ponto</td>
 	</tr>
 	<tr>
 		<td>Tipo de manipulação:</td>
