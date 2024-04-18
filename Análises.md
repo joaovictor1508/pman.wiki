@@ -153,6 +153,18 @@
 		<tr>
 			<td>+ Associar informações de trabalho ao candidato.</td>
 		</tr>
+		<tr>
+			<td>Tipo: Utilitário</td>
+		</tr>
+		<tr>
+			<td>+ Exibir informações dos trabalhos do candidato.</td>
+		</tr>
+		<tr>
+			<td>+ Exibir formulário de registro.</td>
+		</tr>
+		<tr>
+			<td>+ Exibir perfil do candidato (PMAN ID).</td>
+		</tr>
         </tbody>
 </table>
 <br>
@@ -188,6 +200,12 @@
 		<tr>
 			<td>+ Registrar ponto.</td>
 		</tr>
+		<tr>
+			<td>Tipo: Utilitário</td>
+		</tr>
+		<tr>
+			<td>+ Exibir tela de registro de ponto.</td>
+		</tr>
         </tbody>
 </table>
 <br>
@@ -213,33 +231,6 @@
         </tbody>
 </table>
 <br>
-<table class="tabela">
-	<thead>
-		<tr>
-			<th><< Serviço de exibição>></th>
-		</tr>
-	</thead>
-	<tbody>
-		<tr>
-<td>Tipo: Utilitário</td>
-		<tr>
-		<tr>
-			<td>+ Exibir informações dos trabalhos do candidato.</td>
-		</tr>
-		<tr>
-			<td>+ Exibir tela de registro de ponto.</td>
-		</tr>
-		<tr>
-			<td>+ Exibir formulário de registro.</td>
-		</tr>
-		<tr>
-			<td>+ Exibir perfil do candidato (PMAN ID).</td>
-		</tr>
-        </tbody>
-</table>
-<br>
-
-
 ## Análise de Gaps <br>
 **<< Serviço de Usuário >>**
 Gap de lógica.<br>
