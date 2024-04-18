@@ -96,16 +96,16 @@
 		        <td>Cadastrar usuário na plataforma.</td>
 		</tr>
 		<tr>
-		        <td>Associar informações de trabalho ao candidato.</td>
+		        <td>Cadastrar informações de trabalho ao candidato.</td>
 		</tr>
 		<tr>
-		        <td>Vincular candidato ao contratante.</td>
+		        <td>Atualizar informações de contratante.</td>
 		</tr>
 		<tr>
 		        <td>Notificar vínculo de trabalho ao candidato.</td>
 		</tr>
 		<tr>
-		        <td>Exibir informações dos trabalhos do candidato.</td>
+		        <td>Consultar informações dos trabalhos do candidato.</td>
 		</tr>
 		<tr>
 		        <td>Calcular pagamento proporcional do candidato.</td>
@@ -117,10 +117,7 @@
 		        <td>Gerar link de pagamento.</td>
 		</tr>
 		<tr>
-		        <td>Exibir formulário de registro.</td>
-		</tr>
-		<tr>
-		        <td>Exibir perfil do candidato (PMAN ID).</td>
+		        <td>Consultar perfil do candidato (PMAN ID).</td>
 		</tr>
 		<tr>
 		        <td>Registrar ponto.</td>
@@ -129,7 +126,7 @@
 		        <td>Notificar candidato que o mesmo não está associado a nenhum trabalho.</td>
 		</tr>
 		<tr>
-		        <td>Exibir tela de registro de ponto.</td>
+		        <td>Consultar marcação de ponto.</td>
 		</tr>
          </tbody>
 </table>
@@ -142,28 +139,22 @@
 	</thead>
 	<tbody>
 		<tr>
-<td>Tipo: Tarefa</td>
+<td>Tipo: Entidade</td>
 		<tr>
 		<tr>
 			<td>+ Cadastrar usuário na plataforma.</td>
 		</tr>
 		<tr>
-			<td>+ Vincular candidato ao contratante.</td>
+			<td>+ Atualizar informações de contratante.</td>
 		</tr>
 		<tr>
-			<td>+ Associar informações de trabalho ao candidato.</td>
+			<td>+ Cadastrar informações de trabalho ao candidato.</td>
 		</tr>
 		<tr>
-			<td>Tipo: Utilitário</td>
+			<td>+ Consultar informações dos trabalhos do candidato.</td>
 		</tr>
 		<tr>
-			<td>+ Exibir informações dos trabalhos do candidato.</td>
-		</tr>
-		<tr>
-			<td>+ Exibir formulário de registro.</td>
-		</tr>
-		<tr>
-			<td>+ Exibir perfil do candidato (PMAN ID).</td>
+			<td>+ Consultar perfil do candidato (PMAN ID).</td>
 		</tr>
         </tbody>
 </table>
@@ -198,13 +189,10 @@
 <td>Tipo: Entidade</td>
 		<tr>
 		<tr>
-			<td>+ Registrar ponto.</td>
+			<td>+ Cadastrar ponto.</td>
 		</tr>
 		<tr>
-			<td>Tipo: Utilitário</td>
-		</tr>
-		<tr>
-			<td>+ Exibir tela de registro de ponto.</td>
+			<td>+ Consultar marcação de ponto.</td>
 		</tr>
         </tbody>
 </table>
@@ -250,15 +238,14 @@ Gap de lógica.<br>
 ## Cenários de Reuso <br>
 Cadastrar usuário na plataforma. -  Operação não existente.<br>
 Vincular candidato ao contratante. -  Operação não existente.<br>
-Associar informações de trabalho ao candidato. -  Operação não existente.<br>
+Atualizar informações de contratante. -  Operação não existente.<br>
 Calcular pagamento proporcional do candidato. -  Operação não existente.<br>
 Gerar link de pagamento. -  Operação não existente.<br>
-Registrar ponto. -  Operação não existente.<br>
+Cadastrar ponto. -  Operação não existente.<br>
 Notificar vínculo de trabalho ao candidato. -  Operação não existente.<br>
 Notificar candidato que o mesmo não está associado a nenhum trabalho. -  Operação não existente.<br>
 Notificar contratante do pagamento pendente. -  Operação não existente.<br>
-Exibir informações dos trabalhos do candidato. -  Operação não existente.<br>
-Exibir tela de registro de ponto. -  Operação não existente.<br>
-Exibir formulário de registro. -  Operação não existente.<br>
-Exibir perfil do candidato (PMAN ID) -  Operação não existente.<br>
+Consultar informações dos trabalhos do candidato. -  Operação não existente.<br>
+Consultar marcação de ponto. -  Operação não existente.<br>
+Consultar perfil do candidato (PMAN ID) -  Operação não existente.<br>
 
