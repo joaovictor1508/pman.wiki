@@ -200,7 +200,7 @@
 <table class="tabela">
 	<thead>
 		<tr>
-			<th><< Serviço de notificação>></th>
+			<th><< Serviço de notificar>></th>
 		</tr>
 	</thead>
 	<tbody>
