@@ -208,13 +208,13 @@
 <td>Tipo: Utilitário</td>
 		<tr>
 		<tr>
-			<td>+ Notificar vínculo de trabalho ao candidato.</td>
+			<td>+ Enviar mensagem de vínculo de trabalho ao candidato.</td>
 		</tr>
 		<tr>
-			<td>+ Notificar candidato que o mesmo não está associado a nenhum trabalho.</td>
+			<td>+ Enviar mensagem para o candidato que o mesmo não está associado a nenhum trabalho.</td>
 		</tr>
 		<tr>
-			<td>+ Notificar contratante do pagamento pendente.</td>
+			<td>+ Enviar mensagem ao contratante do pagamento pendente.</td>
 		</tr>
         </tbody>
 </table>
