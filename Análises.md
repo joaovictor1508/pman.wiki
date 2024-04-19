@@ -186,7 +186,7 @@
 	</thead>
 	<tbody>
 		<tr>
-<td>Tipo: Entidade</td>
+<td>Tipo: Utilitário</td>
 		<tr>
 		<tr>
 			<td>+ Cadastrar ponto.</td>
