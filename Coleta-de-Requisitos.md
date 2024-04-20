@@ -29,6 +29,13 @@
 		<td>Como candidato, eu posso consultar informações do meu trabalho para consultar os detalhes combinados com o contratante.</td>
 		<td>1. O candidato não pode consultar informações do trabalho se não estiver vinculado a um contratante.</td>
 	</tr>
+<tr>
+		<td>H5</td>
+		<td>Como candidato, eu posso registrar meu horário de entrada e saída.</td>
+		<td>1. O candidato não pode marcar ponto se não tiver informações de trabalho vinculadas ao seu perfil.<br>
+                    2. O candidato não pode marcar ponto se não tiver vinculado a algum contratante
+                </td>
+	</tr>
 	<tbody>
 </table>
 
