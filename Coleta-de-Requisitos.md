@@ -45,8 +45,8 @@
 		<th>Funcionalidade</th>
 	</tr>	</thead>	<tbody>	<tr>
 		<td>H1&nbsp;</td>
-		<td>Como contratante, eu preciso atribuir um cargo ao meu candidato e informações do trabalho.</td>
-		<td>Atribuir um cargo ao candidato.</td>
+		<td>Como contratante, eu preciso atribuir informações de trabalho ao meu candidato.</td>
+		<td>Atribuir informações de trabalho ao candidato.</td>
 	</tr>
 	<tr>
 		<td>H2</td>
@@ -78,33 +78,39 @@
 <table>
 	<thead>
 	<tr>
+		<th>#</th>
 		<th>ID</th>
 		<th>Funcionalidade</th>
 		<th>Prioridade</th>
 	</tr>	</thead>	<tbody>	<tr>
-		<td>1&nbsp;</td>
-		<td>Atribuir um cargo ao candidato.</td>
+		<td>1</td>
+		<td>H1</td>
+		<td>Atribuir informações de trabalho ao candidato.</td>
 		<td>Muito Alta</td>
 	</tr>
 	<tr>
 		<td>2</td>
-		<td>Realizar pagamento.<br></td>
-		<td>Média</td>
-	</tr>
-	<tr>
-		<td>3</td>
+		<td>H3</td>
 		<td>Cadastrar na plataforma.<br></td>
 		<td>Muito Alta</td>
 	</tr>
 	<tr>
+		<td>3</td>
+		<td>H5</td>
+		<td>Registrar ponto.<br></td>
+		<td>Alta</td>
+	</tr>
+	<tr>
 		<td>4</td>
-		<td>Consultar informações de trabalho.<br></td>
+		<td>H2</td>
+		<td>Realizar pagamento.<br></td>
 		<td>Média</td>
 	</tr>
 	<tr>
 		<td>5</td>
-		<td>Registrar ponto.<br></td>
-		<td>Alta</td>
+		<td>H4</td>
+		<td>Consultar informações de trabalho.<br></td>
+		<td>Média</td>
 	</tr>
-	<tbody>
+	</tbody>
 </table>
