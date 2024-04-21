@@ -2,6 +2,7 @@
 # Gestão
 * ### [Sobre](https://github.com/joaovictor1508/pman/wiki)
 * ### [Canvas do Projeto](https://github.com/joaovictor1508/pman/wiki/Modelo-Canvas)
+* ### [Plano](https://github.com/joaovictor1508/pman/wiki/Plano-de-Projeto)
 * ### [Atividades GCS](https://github.com/joaovictor1508/pman/wiki/Atividades-da-GCS)
 * ### [Coleta de Requisitos](https://github.com/joaovictor1508/pman/wiki/Coleta-de-Requisitos)
 * ### [Estimativas](https://github.com/joaovictor1508/pman/wiki/Estimativas)
