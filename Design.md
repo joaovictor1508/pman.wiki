@@ -1,9 +1,44 @@
 # Diagrama de Classes
 ![diagramaClasse](https://github.com/joaovictor1508/pman/assets/127452811/f076fc65-2756-4e44-b18c-87cb93ca9ab8)
 
+<h2>Mensagens</h2>
+<< Mensagem >><br/>
+DadosCadastroUsuario<br/>
+- nome: String<br/>
+- login: String<br/>
+- senha: String<br/>
+<br/>
+<< Mensagem >><br/>
+DadosPerfilCandidato<br/>
+- nome: String<br/>
+<br/>
+<< Mensagem >><br/>
+InformacoesTrabalhoCandidato<br/>
+- infoTrabalho: String<br/>
+<br/>
+<< Mensagem >><br/>
+DadosAtribuicaoTrabalho<br/>
+- infoTrabalho: String<br/>
+- candidato: pmanID<br/>
+<br/>
+<< Mensagem >><br/>
+VincularCandidato<br/>
+- contratante: pmanID<br/>
+- candidato: pmanID<br/>
+<br/>
+<< Mensagem >><br/>
+DadosPonto<br/>
+- ponto: dataHoraPonto<br/>
+<br/>
+<< Mensagem >><br/>
+DadosParaPagamento<br/>
+- ponto: DadosPonto<br/>
+- candidato: infoTrabalho<br/>
+<br/>
+
 <h2><< Serviço de Usuário >></h2>
 <h3>Entidade</h3>
-<h4>Interface Usuário<h4/>
+<h4>Interface Usuário<h4/><br/>
 <table border="1">
   <tr>
     <th>Serviço</th>
@@ -39,7 +74,6 @@
     <td></td>
   </tr>
 </table>
-
 <h2><< Serviço de Pagamento>></h2>
 <h3>Tarefa</h3>
 <h4>Interface Pagamento<h4/>
