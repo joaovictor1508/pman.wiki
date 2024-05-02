@@ -3,10 +3,8 @@
 
 <h2><< Serviço de Usuário >></h2>
 <h3>Entidade</h3>
+<h4>Interface Usuário<h4/>
 <table border="1">
-<tr>
-<th colspan="3">Interface Usuário<th/>
-</tr>
   <tr>
     <th>Serviço</th>
     <th>Input -&gt;</th>
@@ -44,6 +42,7 @@
 
 <h2><< Serviço de Pagamento>></h2>
 <h3>Tarefa</h3>
+<h4>Interface Pagamento<h4/>
 <table border="1">
   <tr>
     <th>Serviço</th>
@@ -64,6 +63,7 @@
 
 <h2><< Serviço de Ponto>></h2>
 <h3>Utilitário</h3>
+<h4>Interface Ponto<h4/>
 <table border="1">
   <tr>
     <th>Serviço</th>
@@ -84,6 +84,7 @@
 
 <h2><< Serviço notificar>></h2>
 <h3>Utilitário</h3>
+<h4>Interface Notificar<h4/>
 <table border="1">
   <tr>
     <th>Serviço</th>
