@@ -1,4 +1,5 @@
-![image](https://github.com/joaovictor1508/pman/assets/127452811/dfdfd290-3125-4366-a441-c46b4d57d292)
+# Diagrama de Classes
+![diagramaClasse](https://github.com/joaovictor1508/pman/assets/127452811/f076fc65-2756-4e44-b18c-87cb93ca9ab8)
 
 <h2><< Serviço de Usuário >></h2>
 <h3>Entidade</h3>
