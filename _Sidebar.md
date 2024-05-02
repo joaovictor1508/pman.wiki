@@ -11,6 +11,7 @@
 * ### [Casos de Uso](https://github.com/joaovictor1508/pman/wiki/Casos-de-uso)
 * ### [Análises](https://github.com/joaovictor1508/pman/wiki/An%C3%A1lises)
 * ### [Riscos](https://github.com/joaovictor1508/pman/wiki/Riscos)
+* ### [Design](https://github.com/joaovictor1508/pman/wiki/Design)
 # Negócio
 * ### [Requisitos não funcionais](https://github.com/joaovictor1508/pman/wiki/Requisitos-n%C3%A3o-funcionais)
 
