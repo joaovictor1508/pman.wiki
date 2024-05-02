@@ -4,6 +4,9 @@
 <h2><< Serviço de Usuário >></h2>
 <h3>Entidade</h3>
 <table border="1">
+<tr>
+<th colspan="3">Interface Usuário<th/>
+</tr>
   <tr>
     <th>Serviço</th>
     <th>Input -&gt;</th>
