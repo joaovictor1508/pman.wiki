@@ -1,6 +1,7 @@
 ![image](https://github.com/joaovictor1508/pman/assets/127452811/dfdfd290-3125-4366-a441-c46b4d57d292)
 
-<h2>Serviço de Usuário</h2>
+<h2><< Serviço de Usuário >></h2>
+<h3>Entidade</h3>
 <table border="1">
   <tr>
     <th>Serviço</th>
@@ -37,7 +38,8 @@
   </tr>
 </table>
 
-<h2>Serviço de Pagamento</h2>
+<h2><< Serviço de Pagamento>></h2>
+<h3>Tarefa</h3>
 <table border="1">
   <tr>
     <th>Serviço</th>
@@ -56,7 +58,8 @@
   </tr>
 </table>
 
-<h2>Serviço de Ponto</h2>
+<h2><< Serviço de Ponto>></h2>
+<h3>Utilitário</h3>
 <table border="1">
   <tr>
     <th>Serviço</th>
@@ -75,7 +78,8 @@
   </tr>
 </table>
 
-<h2>Serviço Notificar</h2>
+<h2><< Serviço notificar>></h2>
+<h3>Utilitário</h3>
 <table border="1">
   <tr>
     <th>Serviço</th>
