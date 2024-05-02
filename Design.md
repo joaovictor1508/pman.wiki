@@ -44,7 +44,7 @@
   <tr>
     <th>Serviço</th>
     <th>Input -&gt;</th>
-    <th>&lt;-Output</th>
+    <th>&lt;- Output</th>
   </tr>
   <tr>
     <td>Calcular pagamento proporcional do candidato.</td>
@@ -64,7 +64,7 @@
   <tr>
     <th>Serviço</th>
     <th>Input -&gt;</th>
-    <th>&lt;-Output</th>
+    <th>&lt;- Output</th>
   </tr>
   <tr>
     <td>Cadastrar ponto.</td>
