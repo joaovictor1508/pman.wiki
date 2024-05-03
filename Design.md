@@ -1,5 +1,6 @@
 # Diagrama de Classes
-![diagramaClasse](https://github.com/joaovictor1508/pman/assets/127452811/f076fc65-2756-4e44-b18c-87cb93ca9ab8)
+![diagramaClasse](https://github.com/joaovictor1508/pman/assets/127452811/7093d9eb-a678-4497-9ef5-977e1cf83986)
+
 
 <h2>Mensagens</h2>
 <table>
