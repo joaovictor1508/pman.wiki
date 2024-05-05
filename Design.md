@@ -1,4 +1,22 @@
 <h2>Políticas e SLAs</h2>
+<h3><strong>Serviço de Usuário</strong><br></h3>
+RNF01 - Interface de usuário intuitiva e simplificada.<br>
+RNF02 - Seguir protocolos de segurança e privacidade para manipulação de informações sensíveis.<br>
+RNF03 - Suportar conexões e atualizações simultâneas.<br>
+RNF04 - Possibilidade ede acesso em território nacional.<br>
+
+<h3><strong>Serviço de Pagamento</strong><br></h3>
+RNF03 - Suportar conexões e atualizações simultâneas.<br>
+RNF04 - Possibilidade ede acesso em território nacional.<br>
+
+<h3><strong>Serviço de Ponto</strong><br></h3>
+RNF01 - Interface de usuário intuitiva e simplificada.<br>
+RNF03 - Suportar conexões e atualizações simultâneas.<br>
+RNF04 - Possibilidade ede acesso em território nacional.<br>
+
+<h3><strong>Serviço de Notificar</strong><br></h3>
+RNF04 - Possibilidade ede acesso em território nacional.<br>
+RNF05 - Garantir entrega rápida de notificações push no dispositivo do usuário.<br>
 <h2>Mensagens</h2>
 <table>
 	<thead>
