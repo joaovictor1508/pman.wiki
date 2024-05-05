@@ -8,7 +8,7 @@
 	</thead>
 	<tbody>
 		<tr>
-			<td>DadosCadastro</td>
+			<td><strong>DadosCadastro</strong></td>
 		</tr>
 		<tr>
 			<td>- nome: String</td>
@@ -36,7 +36,7 @@
 	</thead>
 	<tbody>
 		<tr>
-			<td>DadosTrabalho<br/></td>
+			<td><strong>DadosTrabalho<br/></strong></td>
 		</tr>
 		<tr>
 			<td>- dataHoraPonto: datetime<br/></td>
