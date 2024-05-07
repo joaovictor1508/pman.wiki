@@ -208,3 +208,6 @@ RNF05 - Garantir entrega rápida de notificações push no dispositivo do usuár
 		</tr>
 	</tbody>
 </table>
+
+![interface-msg (1)](https://github.com/joaovictor1508/pman/assets/91041293/9e129a0b-15c7-4de6-9cc6-f0c431ce3ee6)
+
