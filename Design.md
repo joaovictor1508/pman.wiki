@@ -1,22 +1,16 @@
 <h2>Políticas e SLAs</h2>
 <h3><strong>Serviço de Usuário</strong><br></h3>
-RNF01 - Interface de usuário intuitiva e simplificada.<br>
-RNF02 - Seguir protocolos de segurança e privacidade para manipulação de informações sensíveis.<br>
-RNF03 - Suportar conexões e atualizações simultâneas.<br>
-RNF04 - Possibilidade ede acesso em território nacional.<br>
+Seguir protocolos de segurança e privacidade para manipulação de informações sensíveis.<br>
+Suportar conexões e atualizações simultâneas.<br>
 
 <h3><strong>Serviço de Pagamento</strong><br></h3>
-RNF03 - Suportar conexões e atualizações simultâneas.<br>
-RNF04 - Possibilidade ede acesso em território nacional.<br>
+Suportar conexões e atualizações simultâneas.<br>
 
 <h3><strong>Serviço de Ponto</strong><br></h3>
-RNF01 - Interface de usuário intuitiva e simplificada.<br>
-RNF03 - Suportar conexões e atualizações simultâneas.<br>
-RNF04 - Possibilidade ede acesso em território nacional.<br>
+Suportar conexões e atualizações simultâneas.<br>
 
 <h3><strong>Serviço de Notificar</strong><br></h3>
-RNF04 - Possibilidade ede acesso em território nacional.<br>
-RNF05 - Garantir entrega rápida de notificações push no dispositivo do usuário.<br>
+Garantir entrega rápida de notificações push no dispositivo do usuário.<br>
 <h2>Mensagens</h2>
 <table>
 	<thead>
@@ -36,9 +30,6 @@ RNF05 - Garantir entrega rápida de notificações push no dispositivo do usuár
 		</tr>
 		<tr>
 			<td>- senha: String</td>
-		</tr>
-		<tr>
-			<td>- infoTrabalho: String</td>
 		</tr>
 		<tr>
 			<td>- identificacaoUsuario: int</td>
@@ -70,6 +61,9 @@ RNF05 - Garantir entrega rápida de notificações push no dispositivo do usuár
 		</tr>
         <tr>
 			<td>- statusTrabalho: String</td>
+		</tr>
+		<tr>
+			<td>- infoTrabalho: String</td>
 		</tr>
 	</tbody>
 </table>
@@ -108,7 +102,7 @@ RNF05 - Garantir entrega rápida de notificações push no dispositivo do usuár
 			<td>→ Input idUsuario: DadosCadastro.identificacaoUsuario</td>
 		</tr>
         <tr>
-			<td>← Output infoTrabalho: DadosCadastro.infoTrabalho</td>
+			<td>← Output infoTrabalho: DadosTrabalho</td>
 		</tr>
         <tr>
 			<td><strong>+ Consultar perfil do candidato.</strong></td>
@@ -208,6 +202,4 @@ RNF05 - Garantir entrega rápida de notificações push no dispositivo do usuár
 		</tr>
 	</tbody>
 </table>
-
-![interface-msg (1)](https://github.com/joaovictor1508/pman/assets/91041293/9e129a0b-15c7-4de6-9cc6-f0c431ce3ee6)
 
