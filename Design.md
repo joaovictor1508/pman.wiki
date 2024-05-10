@@ -204,12 +204,17 @@ Garantir entrega rápida de notificações push no dispositivo do usuário.<br>
 </table>
 <h3><< Serviço Usuário >></h3>
 
-![image](https://github.com/joaovictor1508/pman/assets/127452811/63cd68a9-a2f9-42fb-8440-88632d6bc2f5)
+![image](https://github.com/joaovictor1508/pman/assets/91041293/9db9980d-2ccb-40bc-a625-1ecbeb428cea)
 
 <h3><< Serviço Pagamento >><h3>
 
-![image](https://github.com/joaovictor1508/pman/assets/91041293/429bd6df-2103-48c1-b43c-fbf0a76dc058)
+![image](https://github.com/joaovictor1508/pman/assets/91041293/342c6888-53ef-4694-b424-98d3adc24e17)
 
 <h3><< Serviço Ponto >><h3>
 
-![image](https://github.com/joaovictor1508/pman/assets/91041293/32498282-445b-47d8-aa5b-dc125e9e86dd)
+![image](https://github.com/joaovictor1508/pman/assets/91041293/361ea669-4a58-4966-aebb-ffac3811a250)
+
+<h3><< Serviço Notificar>><h3>
+
+![image](https://github.com/joaovictor1508/pman/assets/91041293/b36921dc-f147-4319-b6eb-06fc6837a661)
+
