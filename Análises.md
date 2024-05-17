@@ -219,6 +219,7 @@
         </tbody>
 </table>
 <br>
+
 ## Análise de Gaps <br>
 **<< Serviço de Usuário >>**
 Gap de lógica.<br>
