@@ -4,7 +4,8 @@ Seguir protocolos de segurança e privacidade para manipulação de informaçõe
 Suportar conexões e atualizações simultâneas.<br>
 
 <h3><strong>Serviço de Pagamento</strong><br></h3>
-Suportar conexões e atualizações simultâneas.<br>
+Suportar conexões e atualizações simultâneas. (Disponibilidade) <br>
+Seguir protocolos de segurança e privacidade para manipulação de informações sensíveis. (Segurança)<br>
 
 <h3><strong>Serviço de Ponto</strong><br></h3>
 Suportar conexões e atualizações simultâneas.<br>
