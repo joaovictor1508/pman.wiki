@@ -6,6 +6,7 @@
 * ### [Coleta de Requisitos](https://github.com/joaovictor1508/pman/wiki/Coleta-de-Requisitos)
 * ### [Plano de Projeto](https://github.com/joaovictor1508/pman/wiki/Plano-de-Projeto)
 * ### [Estimativas](https://github.com/joaovictor1508/pman/wiki/Estimativas)
+* ### [Gerenciamento e Métricas](https://github.com/joaovictor1508/pman/wiki/Gerenciamento-e-M%C3%A9tricas)
 # Modelagem
 * ### [AS IS - TO BE](https://github.com/joaovictor1508/pman/wiki/AS-IS--%E2%80%90-TO-BE)
 * ### [Casos de Uso](https://github.com/joaovictor1508/pman/wiki/Casos-de-uso)
